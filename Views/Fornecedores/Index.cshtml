@@ -1,0 +1,27 @@
+﻿@model List<Fornecedor>
+
+<h2>Lista de Fornecedores</h2>
+<a asp-action="Create" class="btn btn-outline-primary">Novo Fornecedor</a>
+<br />
+<table class="table">
+    <thead>
+        <tr>
+            <th>Fornecedor</th>
+            <th>Telefone</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.Nome)</td>
+                <td>@Html.DisplayFor(modelItem => item.Telefone)</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary">Editar</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger">Deletar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

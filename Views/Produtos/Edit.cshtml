@@ -1,0 +1,27 @@
+﻿@model ControleDeMercadinho.Models.Produto
+
+<h1>Alteração de Produto</h1>
+<br />
+
+<form asp-action="Edit" method="post">
+
+    <div class="from-group">
+        <label>Nome</label>
+        <input type="text" asp-for="Nome" required class="form-control" />
+    </div>
+
+    <div class="from-group">
+        <label>Preço</label>
+        <input type="number" asp-for="Preco" required class="form-control" />
+    </div>
+
+    <div class="from-group">
+        <label>Estoque</label>
+        <input type="number" asp-for="Estoque" required class="form-control" />
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Salvar</button>
+    <a asp-action="Index" class="btn btn-secondary">Voltar</a>
+
+</form>
+
